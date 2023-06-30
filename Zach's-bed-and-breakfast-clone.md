@@ -1,5 +1,8 @@
 The store is shape below:
 
+```
+js
+
 store = {
   session: {},
   spots: {
@@ -71,3 +74,5 @@ store = {
     },
   },
 };
+
+```
