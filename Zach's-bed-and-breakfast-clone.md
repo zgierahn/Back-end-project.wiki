@@ -1,7 +1,6 @@
 The store is shape below:
 
 ```
-.js
 
 store = {
   session: {},
